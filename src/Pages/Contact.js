@@ -1,4 +1,3 @@
-
 import b1 from './img/carousel-1.jpg';
 import b4 from './img/call-to-action.jpg'
 import b5 from './img/property-1.jpg';
