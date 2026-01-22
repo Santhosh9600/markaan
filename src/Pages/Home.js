@@ -116,27 +116,6 @@ const properties = [
 ];
 
 
-const testimonials = [
-  {
-    img: b15,
-    name: "Client Name",
-    role: "Profession",
-    text: "Tempor stet labore dolor clita stet diam amet ipsum dolor duo ipsum rebum stet dolor amet diam stet. Est stet ea lorem amet est kasd kasd erat eos",
-  },
-  {
-    img: b16,
-    name: "Client Name",
-    role: "Profession",
-    text: "Tempor stet labore dolor clita stet diam amet ipsum dolor duo ipsum rebum stet dolor amet diam stet. Est stet ea lorem amet est kasd kasd erat eos",
-  },
-  {
-    img: b17,
-    name: "Client Name",
-    role: "Profession",
-    text: "Tempor stet labore dolor clita stet diam amet ipsum dolor duo ipsum rebum stet dolor amet diam stet. Est stet ea lorem amet est kasd kasd erat eos",
-  },
-];
-
 const Home = () => {
   return (
     <>
@@ -420,39 +399,65 @@ const Home = () => {
 
   {/* TESTIMONIAL */}
   
-    <div className="testimonial-section">
-      <div className="container">
+   {/* our clints say! */}
+<div className='container-our'>
+<h1>Our clients Say!</h1>
+<p>Eirmod sed ipsum dolor sit rebum labore magna erat. Tempor ut dolore lorem kasd<br></br>
+vero ipsum sit eirmod sit. Ipsum diam justo sed rebum vero dolor duo.</p>
+</div>
+<div class="container py-5">
+  <div class="testimonial-wrapper">
 
-        <div className="row mb-5">
-          <div className="col-lg-6">
-            <h2 className="fw-bold">Our Clients Say!</h2>
-            <p className="text-muted">
-              Eirmod sed ipsum dolor sit rebum labore magna erat.
-              Tempor ut dolore lorem kasd vero ipsum sit eirmod sit.
-            </p>
-          </div>
-        </div>
+    {/* Testimonial 1 */}
+    <div class="testimonial-box">
+      <p>
+      Tempor stet labore dolor clita stet diam amet ipsum dolor duo ipsum rebum stet dolor amet diam stet. Est stet ea lorem amet<br></br>
+      est kasd kasd erat eos
+      </p>
 
-        <div className="row g-4">
-          {testimonials.map((item, index) => (
-            <div className="col-lg-4 col-md-6" key={index}>
-              <div className="testimonial-card">
-
-                <p className="testimonial-text">{item.text}</p>
-
-                <div className="client-info">
-                  <img src={item.img} alt="client" />
-                  <div>
-                    <h6>{item.name}</h6>
-                    <small>{item.role}</small>
-                  </div>
-                </div>
-              </div>
-            </div>
-          ))}
+      <div class="client-info">
+        <img src={b15} alt=""></img>
+        <div>
+          <h4 class="client-name">Client Name</h4>
+          <h4 class="client-role">Profession</h4>
         </div>
       </div>
     </div>
+
+    {/*Testimonial 2 */}
+    <div class="testimonial-box">
+      <p>
+      Tempor stet labore dolor clita stet diam amet ipsum dolor duo ipsum rebum stet dolor amet diam stet. Est stet ea lorem amet<br></br>
+      est kasd kasd erat eos
+      </p>
+
+      <div class="client-info">
+        <img src={b16} alt=""></img>
+        <div>
+          <h4 class="client-name">Client Name</h4>
+          <h4 class="client-role">Profession</h4>
+        </div>
+      </div>
+    </div>
+    <br></br>
+
+    {/*Testimonial 3 */}
+    <div class="testimonial-box mb-0">
+      <p>
+      Tempor stet labore dolor clita stet diam amet ipsum dolor duo ipsum rebum stet dolor amet diam stet. Est stet ea lorem amet<br></br>
+      est kasd kasd erat eos
+      </p>
+
+      <div class="client-info">
+        <img src={b17} alt=""></img>
+        <div>
+          <h4 class="client-name">Client Name</h4>
+          <h4 class="client-role">Profession</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
 
       {/* FOOTER */}
 
