@@ -18,7 +18,7 @@ const Error=()=>
             <br/>
             </div>
         <div className='aboutpage'>
-            <h2><span>Home</span>/<span>Pages</span>/404 Error</h2>
+            <h2><span>Home</span>/<span>Pages</span>/404Error</h2>
             <img src={b1}></img>
         </div>
 

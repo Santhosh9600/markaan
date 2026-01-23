@@ -400,9 +400,10 @@
 /* ERROR PAGE */
 
 .notfound-wrapper {
-  margin-top: 230px;
+  margin-top: 50px;
   justify-content: center;
   color: black;
+  margin-bottom: 50px;
 }
 
 .error-code {
@@ -538,7 +539,6 @@
       color: #6c757d;
       margin: 0;
     }
-
 
 
    /* FOOTER */
