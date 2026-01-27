@@ -19,7 +19,7 @@ import "bootstrap/dist/css/bootstrap.min.css"
 export default function App()
 {
   return(
-    <BrowserRouter>
+    <BrowserRouter basename="/Makaan">
     <Routes>
       <Route element={<Layout/>}>
       <Route index element={<Home/>}/>
