@@ -245,12 +245,12 @@ const Propertylist=()=>
           <div className="col-lg-3 col-md-6">
             <h5 className="footer-title">Photo Gallery</h5>
             <div className="gallery">
-              <img src={b5} alt="" />
+              <img src={b5} alt=""/>
               <img src={b6} alt="" />
               <img src={b7} alt="" />
               <img src={b8} alt="" />
               <img src={b9} alt="" />
-              <img src={b10} alt="" />
+              <img src={b10} alt=""/>
             </div>
           </div>
 
