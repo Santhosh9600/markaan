@@ -9,14 +9,14 @@ import b2 from './img/carousel-2.jpg';
 import b3 from './img/property-3.jpg';
 import b4 from './img/call-to-action.jpg'
 
-import apartment from "./img/icon-apartment.png";
-import villa from  "./img/icon-apartment.png";
-import home from "./img/icon-apartment.png";
-import office from  "./img/icon-apartment.png";
-import building from  "./img/icon-apartment.png";
-import townhouse from  "./img/icon-apartment.png";
-import shop from  "./img/icon-apartment.png";
-import garage from  "./img/icon-apartment.png";
+import a1 from "./img/icon-apartment.png";
+import a2 from  "./img/icon-apartment.png";
+import a3 from "./img/icon-apartment.png";
+import a4 from  "./img/icon-apartment.png";
+import a5 from  "./img/icon-apartment.png";
+import a6 from  "./img/icon-apartment.png";
+import a7 from  "./img/icon-apartment.png";
+import a8 from  "./img/icon-apartment.png";
 
 
 import b5 from './img/property-1.jpg';
@@ -36,14 +36,14 @@ import b16 from "./img/testimonial-2.jpg";
 import b17 from "./img/testimonial-3.jpg";
 
 const propertyData = [
-  { title: "Apartment",p:"123 Properties", img: apartment },
-  { title: "Villa",p:"123 Properties", img: villa },
-  { title: "Home",p:"123 Properties", img: home },
-  { title: "Office",p:"123 Properties", img: office },
-  { title: "Building",p:"123 Properties", img: building },
-  { title: "Townhouse",p:"123 Properties", img: townhouse },
-  { title: "Shop",p:"123 Properties", img: shop },
-  { title: "Garage",p:"123 Properties", img: garage },
+  { title: "Apartment",p:"123 Properties", img: a1 },
+  { title: "Villa",p:"123 Properties", img: a2 },
+  { title: "Home",p:"123 Properties", img: a3 },
+  { title: "Office",p:"123 Properties", img: a4 },
+  { title: "Building",p:"123 Properties", img: a5 },
+  { title: "Townhouse",p:"123 Properties", img: a6 },
+  { title: "Shop",p:"123 Properties", img: a7 },
+  { title: "Garage",p:"123 Properties", img: a8 },
 ];
 
 const properties = [
