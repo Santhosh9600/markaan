@@ -5,7 +5,6 @@ import '@fortawesome/fontawesome-free/css/all.min.css';
 import './index.css';
 
 import b1 from './img/carousel-1.jpg';
-import b2 from './img/carousel-2.jpg';
 import b3 from './img/property-3.jpg';
 import b4 from './img/call-to-action.jpg'
 
@@ -121,29 +120,28 @@ const Home = () => {
     <>
       {/* HERO SECTION */}
       <div className="home">
-        <div className="leftside-1">
-          <h2>
-            Find A <span className="text-success">Perfect Home</span> <br />
-            To Live With Your Family.
-          </h2>
+        <div className="hero-text">
+          <div className="leftside-1">
+            <h2>
+              Find A <span className="text-success">Perfect Home</span> <br />
+              To Live With Your Family.
+            </h2>
+          </div>
+
+          <div className="leftside-2">
+            <p>
+              Vero elitr justo lorem ipsum dolor at set stet sit diam no kasd rebum
+            </p>
+            <p>ipsum et diam justo clita.</p>
+            <button className="btn btn-success" id="get">Get Started</button>
+          </div>
         </div>
+
         <Link className="rightside-1">
           <img src={b1} alt="Home" />
         </Link>
-      </div>
 
-      <div className="main">
-        <div className="leftside-2">
-          <p>
-            Vero elitr justo lorem ipsum dolor at set stet sit diam no kasd rebum</p>
-            <p>ipsum et diam justo clita.
-          </p>
-          <button className="btn btn-success" id="get">Get Started</button>
-        </div>
-
-        <Link className="rightside-2">
-          <img src={b2} alt="Property" />
-        </Link>
+        
       </div>
 
       {/* PROPERTY SEARCH BAR */}

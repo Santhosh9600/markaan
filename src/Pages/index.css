@@ -10,8 +10,15 @@ body {
   overflow-x: hidden;
 }
 
+#root {
+  width: 100%;
+  overflow-x: hidden;
+}
+
 img {
   max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 .navbar
@@ -39,44 +46,58 @@ img {
 .home
 {
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  width: min(100% - 30px, 1200px);
+  margin: 0 auto;
+  padding: 70px 0 20px;
+}
+
+.hero-text {
+  flex: 1 1 48%;
 }
 
 .leftside-1  h2
 {
-  font-size: 49px;
-  margin-left: 150px;
-  margin-top: 65%;
+  font-size: clamp(32px, 5vw, 49px);
+  margin: 0;
 }
+
+.leftside-2 {
+  margin-top: 22px;
+}
+
 .leftside-2 p
 {
   font-size: 18px;
-  margin-left: 150px;
-  margin-top: 20px;
+  margin: 0 0 8px;
+}
+
+.rightside-1 {
+  flex: 1 1 52%;
 }
 
 .rightside-1 img
 {
-  width: 650px;
-  margin-left: 17%;
-  margin-top: -130px;
-  height: 131%;
+  width: 100%;
+  margin: 0;
+  height: 520px;
+  object-fit: cover;
 }
 
+.main {
+  width: min(100% - 30px, 1200px);
+  margin: 0 auto;
+}
 
 #get
 {
-    margin-left: 150px;
+    margin-left: 0;
     width: 150px;
     height: 60px;
     margin-top: 15px;
     color: #fff;
-}
-.rightside-2 img
-{
-  width: 650.1px;
-  margin-left: 53.7%;
-  margin-top: -135px;
-  height: 120%;
 }
 
 /*PROPERTY SEARCH BAR  */
@@ -84,8 +105,8 @@ img {
 .search-bar-bg {
   background: linear-gradient(90deg, #1dbf73, #0f9b5b);
   padding: 30px 0;
-  max-width: 1300px;
-  margin-left: 135px;
+  width: min(100% - 30px, 1300px);
+  margin: 40px auto 0;
 }
 
 
@@ -152,7 +173,7 @@ img {
 
 .hero-section {
   position: relative;
-  padding: 100px ;
+  padding: 100px 0;
   background: #f8f9fa;
 }
 
@@ -179,6 +200,7 @@ img {
 
 .hero-content ul {
   list-style: none;
+  padding-left: 0;
   margin-bottom: 30px;
 }
 
@@ -401,6 +423,7 @@ img {
 
 .agent-buttons {
   display: flex;
+  flex-wrap: wrap;
   gap: 15px;
 }
 
@@ -524,9 +547,10 @@ img {
       border-radius: 6px;
       margin-bottom: 20px;
     }
-    .testimonial-box p
+.testimonial-box p
     {
       font-size: 19px;
+      overflow-wrap: anywhere;
     }
 
     .client-info {
@@ -635,6 +659,7 @@ img {
 
 .newsletter input {
   flex: 1;
+  min-width: 0;
   padding: 10px;
   border: none;
   outline: none;
@@ -676,13 +701,18 @@ img {
 
 .title h1
 {
-  margin-top: 160px;
-  margin-left: 180px;
+  width: min(100% - 30px, 1200px);
+  margin: 120px auto 0;
 }
 .aboutpage
 {
   display: flex;
-  padding-left: 175px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  width: min(100% - 30px, 1200px);
+  margin: 0 auto 40px;
+  padding-left: 0;
 }
 .aboutpage h2 span
 {
@@ -691,411 +721,204 @@ img {
 
 .aboutpage img
 {
-  margin-top: -280px;
-  margin-left: 350px;
-  width: 620px;
-  height: 570px;
+  margin: -120px 0 0;
+  width: min(100%, 620px);
+  height: 420px;
+  object-fit: cover;
 }
 
-/* MEDIA QUERY FOR ALL DEVICES - NO HORIZONTAL SHAKE */
-
-@media (max-width: 1399px) {
-  .leftside-1 h2,
-  .leftside-2 p,
-  #get {
-    margin-left: 80px;
-  }
-
-  .leftside-1 h2 {
-    font-size: 44px;
-    margin-top: 55%;
-  }
-
-  .rightside-1 img,
-  .rightside-2 img {
-    width: 540px;
-  }
-
-  .rightside-1 img {
-    margin-left: 8%;
-  }
-
-  .rightside-2 img {
-    margin-left: 44%;
-  }
-
-  .search-bar-bg {
-    max-width: calc(100% - 80px);
-    margin-left: 40px;
-    margin-right: 40px;
-  }
-
+@media (max-width: 1199.98px) {
+  .home,
+  .aboutpage,
   .title h1 {
-    margin-left: 90px;
-  }
-
-  .aboutpage {
-    padding-left: 90px;
-  }
-
-  .aboutpage img {
-    width: 520px;
-    height: 480px;
-    margin-left: 180px;
-  }
-}
-
-@media (max-width: 1199px) {
-  .leftside-1 h2,
-  .leftside-2 p,
-  #get {
-    margin-left: 50px;
-  }
-
-  .leftside-1 h2 {
-    font-size: 38px;
-    margin-top: 45%;
-  }
-
-  .rightside-1 img,
-  .rightside-2 img {
-    width: 450px;
+    width: min(100% - 24px, 960px);
   }
 
   .rightside-1 img {
-    margin-left: 4%;
-  }
-
-  .rightside-2 img {
-    margin-left: 42%;
+    height: 430px;
   }
 
   .hero-section {
-    padding: 80px 40px;
-  }
-
-  .hero-content h1 {
-    font-size: 36px;
-  }
-
-  .aboutpage img {
-    width: 430px;
-    height: 420px;
-    margin-left: 120px;
+    padding: 80px 0;
   }
 }
 
-@media (max-width: 991px) {
+@media (max-width: 991.98px) {
   .nav-link {
     margin-right: 0;
     font-size: 16px;
   }
 
-  .home,
-  .main,
-  .aboutpage {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
+  .home {
+    padding-top: 50px;
   }
 
-  .leftside-1 h2 {
-    font-size: 36px;
-    margin: 50px 30px 20px;
-  }
-
-  .leftside-2 p {
-    font-size: 17px;
-    margin: 10px 30px 0;
-  }
-
-  #get {
-    margin-left: 30px;
-  }
-
-  .rightside-1,
-  .rightside-2 {
-    display: block;
-    width: 100%;
-    padding: 0 30px;
-  }
-
-  .rightside-1 img,
-  .rightside-2 img {
-    display: block;
-    width: 100%;
-    height: 380px;
-    margin: 25px 0 0;
-    object-fit: cover;
-    border-radius: 8px;
+  .rightside-1 img {
+    height: 360px;
   }
 
   .search-bar-bg {
-    width: auto;
-    max-width: none;
-    margin: 35px 20px 0;
-    padding: 24px 18px;
-    border-radius: 8px;
-  }
-
-  .property-types-section,
-  .contact-agent-section,
-  .property-agent-section {
-    padding: 60px 0;
-  }
-
-  .hero-section {
-    padding: 60px 20px;
+    width: min(100% - 24px, 900px);
+    padding: 24px 0;
   }
 
   .hero-content {
     padding-left: 0;
-    padding-top: 30px;
+    padding-top: 35px;
   }
 
   .hero-content h1 {
-    font-size: 32px;
-  }
-
-  .agent-title {
-    font-size: 31px;
-  }
-
-  .team-img,
-  .agent-img img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-  }
-
-  .testimonial-wrapper {
-    padding: 30px;
-  }
-
-  .testimonial-box p br,
-  .container-our p br {
-    display: none;
-  }
-
-  .title h1 {
-    margin: 70px 30px 0;
-  }
-
-  .aboutpage {
-    padding-left: 30px;
-    padding-right: 30px;
+    font-size: 34px;
   }
 
   .aboutpage img {
-    width: 100%;
-    height: 360px;
-    margin: 25px 0 0;
-    object-fit: cover;
-    border-radius: 8px;
+    width: 480px;
+    height: 340px;
+    margin-top: -80px;
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 767.98px) {
+  .home {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 0 10px;
+  }
+
   .leftside-1 h2 {
-    font-size: 31px;
-    margin: 40px 18px 18px;
+    font-size: 34px;
   }
 
   .leftside-2 p {
     font-size: 16px;
-    margin-left: 18px;
-    margin-right: 18px;
+  }
+
+  .rightside-1 {
+    width: 100%;
+  }
+
+  .rightside-1 img {
+    width: 100%;
+    height: auto;
+    max-height: 360px;
+    margin: 0;
+    object-fit: cover;
   }
 
   #get {
     width: 140px;
-    height: 50px;
-    margin-left: 18px;
-  }
-
-  .rightside-1,
-  .rightside-2 {
-    padding: 0 18px;
-  }
-
-  .rightside-1 img,
-  .rightside-2 img {
-    height: 290px;
+    height: 52px;
   }
 
   .search-bar-bg {
-    margin: 28px 12px 0;
-    padding: 18px 12px;
-  }
-
-  .search-bar-box .form-control,
-  .search-bar-box .form-select,
-  .search-bar-box .btn {
-    height: 46px;
+    margin-top: 30px;
+    padding: 22px 0;
   }
 
   .property-types-section,
   .contact-agent-section,
   .property-agent-section {
-    padding: 45px 0;
-  }
-
-  .property-card1 {
-    padding: 28px 15px;
+    padding: 55px 0;
   }
 
   .hero-section {
-    padding: 45px 12px;
+    padding: 55px 0;
   }
 
-  .hero-content h1 {
-    font-size: 27px;
-  }
-
-  .hero-content ul {
-    padding-left: 0;
-  }
-
-  .property-img img,
-  .property-img-wrapper {
-    height: 220px;
+  .hero-content h1,
+  .agent-title {
+    font-size: 30px;
   }
 
   .property-info {
+    gap: 10px;
     flex-wrap: wrap;
-    gap: 8px 14px;
   }
 
-  .agent-title {
-    font-size: 27px;
-  }
-
-  .agent-buttons {
+  .agent-buttons,
+  .newsletter,
+  .footer-bottom,
+  .aboutpage {
     flex-direction: column;
   }
 
-  .agent-buttons .btn {
+  .agent-buttons .btn,
+  .newsletter button {
     width: 100%;
     justify-content: center;
   }
 
-  .team-img,
-  .agent-img img {
-    height: 260px;
-  }
-
-  .container-our {
-    margin: 45px 15px 0;
-    font-size: 16px;
-  }
-
-  .container-our h1 {
-    font-size: 29px;
+  .newsletter input {
+    width: 100%;
   }
 
   .testimonial-wrapper {
-    padding: 18px 12px;
+    padding: 24px;
   }
 
   .testimonial-box {
-    padding: 18px;
+    padding: 20px;
   }
 
   .testimonial-box p {
     font-size: 16px;
   }
 
-  .client-name,
-  .client-role {
-    font-size: 18px;
-  }
-
   .footer {
-    padding: 50px 0 25px;
-  }
-
-  .newsletter {
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .newsletter button {
-    padding: 10px 18px;
-  }
-
-  .footer-bottom {
-    flex-direction: column;
-    gap: 15px;
-    text-align: center;
-  }
-
-  .bottom-links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 14px;
+    padding: 55px 0 25px;
   }
 
   .bottom-links span {
-    margin-left: 0;
+    display: inline-block;
+    margin: 10px 12px 0 0;
   }
 
   .title h1 {
-    margin: 55px 18px 0;
-    font-size: 32px;
+    margin-top: 70px;
   }
 
   .aboutpage {
-    padding-left: 18px;
-    padding-right: 18px;
-  }
-
-  .aboutpage h2 {
-    font-size: 22px;
-    word-break: break-word;
+    align-items: flex-start;
+    gap: 20px;
   }
 
   .aboutpage img {
-    height: 290px;
-  }
-
-  .error-code {
-    font-size: 85px;
+    width: 100%;
+    height: auto;
+    max-height: 360px;
+    margin: 0;
   }
 }
 
-@media (max-width: 575px) {
+@media (max-width: 575.98px) {
+  .home,
+  .aboutpage,
+  .title h1,
+  .search-bar-bg {
+    width: calc(100% - 20px);
+  }
+
   .leftside-1 h2 {
-    font-size: 27px;
+    font-size: 30px;
   }
 
-  .rightside-1,
-  .rightside-2 {
-    padding: 0 12px;
-  }
-
-  .rightside-1 img,
-  .rightside-2 img,
-  .aboutpage img {
-    height: 230px;
-  }
-
-  .hero-content h1 {
-    font-size: 24px;
-  }
-
+  .hero-content h1,
   .agent-title {
-    font-size: 24px;
+    font-size: 26px;
   }
 
-  .property-img img,
-  .property-img-wrapper {
-    height: 200px;
+  .error-code {
+    font-size: 82px;
   }
 
-  .team-img,
-  .agent-img img {
-    height: 230px;
+  .container-our {
+    margin-top: 55px;
+    padding: 0 10px;
+    font-size: 16px;
+  }
+
+  .container-our h1 {
+    font-size: 28px;
   }
 
   .gallery {
@@ -1105,23 +928,18 @@ img {
 
 @media (max-width: 360px) {
   .leftside-1 h2 {
+    font-size: 27px;
+  }
+
+  .hero-content h1,
+  .agent-title {
     font-size: 24px;
   }
 
-  .leftside-2 p,
-  .testimonial-box p,
-  .agent-text {
-    font-size: 15px;
-  }
-
-  .rightside-1 img,
-  .rightside-2 img,
-  .aboutpage img {
-    height: 200px;
-  }
-
-  .property-info {
-    flex-direction: column;
+  .property-card1 {
+    padding: 30px 15px;
   }
 }
+
+
 
