@@ -1,11 +1,10 @@
 {
   "files": {
-    "main.css": "/markaan/static/css/main.8e29ffeb.css",
-    "main.js": "/markaan/static/js/main.9be99ead.js",
+    "main.css": "/markaan/static/css/main.c3147385.css",
+    "main.js": "/markaan/static/js/main.e7d8e1da.js",
     "static/media/fa-solid-900.woff2": "/markaan/static/media/fa-solid-900.8ae0d37556ff1e685de2.woff2",
     "static/media/fa-brands-400.woff2": "/markaan/static/media/fa-brands-400.1c5c7716b05754cb4eab.woff2",
     "static/media/carousel-1.jpg": "/markaan/static/media/carousel-1.1297b20051c65b561db7.jpg",
-    "static/media/carousel-2.jpg": "/markaan/static/media/carousel-2.335bdd28bfa9505b60a8.jpg",
     "static/media/property-1.jpg": "/markaan/static/media/property-1.5105d687794f3efbb48d.jpg",
     "static/media/property-5.jpg": "/markaan/static/media/property-5.15d91ccb1c2663ef6811.jpg",
     "static/media/property-3.jpg": "/markaan/static/media/property-3.540b6791e880880f0901.jpg",
@@ -17,11 +16,11 @@
     "static/media/team-1.jpg": "/markaan/static/media/team-1.659ee7bb67b1bdfc7ccb.jpg",
     "static/media/fa-v4compatibility.woff2": "/markaan/static/media/fa-v4compatibility.e4340c52a50e727c6afa.woff2",
     "index.html": "/markaan/index.html",
-    "main.8e29ffeb.css.map": "/markaan/static/css/main.8e29ffeb.css.map",
-    "main.9be99ead.js.map": "/markaan/static/js/main.9be99ead.js.map"
+    "main.c3147385.css.map": "/markaan/static/css/main.c3147385.css.map",
+    "main.e7d8e1da.js.map": "/markaan/static/js/main.e7d8e1da.js.map"
   },
   "entrypoints": [
-    "static/css/main.8e29ffeb.css",
-    "static/js/main.9be99ead.js"
+    "static/css/main.c3147385.css",
+    "static/js/main.e7d8e1da.js"
   ]
 }
