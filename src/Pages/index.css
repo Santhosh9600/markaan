@@ -1,4 +1,19 @@
 
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
 .navbar
 {
   position: sticky;
@@ -13,7 +28,7 @@
   margin-right: 15px;
   font-size: 18px;
   color: black; 
-  font-weight: 450px;
+  font-weight: 450;
 }
 
 .nav-link:hover
@@ -682,249 +697,431 @@
   height: 570px;
 }
 
+/* MEDIA QUERY FOR ALL DEVICES - NO HORIZONTAL SHAKE */
 
-
-@media(max-width:1500px)
-{
-    .leftside-1 h2 {
-    margin-left: 50px;
-    width: 420px;
-
-  }
-
-  .leftside-2 p 
-  {
-      margin-left: 50px;
-      width: 420px;
-  }
-   .rightside-1 img
-  {
-    margin-left: 70px;
-  }
-  .rightside-2 img
-  {
-     margin-top: -172px;
-    margin-left: 40%;
-  }
-    #get {
-    margin-left: 50px;
-  }
-
-  .aboutpage img
-  {
-    margin-top: -290px;
-    height: 470px;
-    width: 650px;
-    margin-left: 240px;
-  }
-
-  .title h1
-  {
-    margin-top: 150px;
-    margin-left: 13%;
-  }
-
-  .aboutpage h2
-  {
-    margin-top: -40px;
-    margin-left: -90px;
-    width: 350px;
-  }
-}
-
-@media(max-width:1279px)
-{
-  .leftside-1 h2 {
-    margin-left: 50px;
-    width: 420px;
-
-  }
-
-  .leftside-2 p 
-  {
-      margin-left: 50px;
-      width: 420px;
-  }
-
-  .rightside-1 img
-  {
-    margin-left: 20px;
-  }
-  .rightside-2 img
-  {
-    margin-top: -172px;
-    margin-left: 40%;
-  }
-  #get {
-    margin-left: 50px;
-  }
-
-    .aboutpage img
-  {
-    margin-top: -290px;
-    height: 490px;
-    width: 590px;
-    margin-left: 280px;
-  }
-
-  .title h1
-  {
-    margin-top: 150px;
-    margin-left: 13%;
-  }
-
-  .aboutpage h2
-  {
-    margin-top: -40px;
-    margin-left: -90px;
-  }
-}
-
-@media (max-width: 1200px) {
-
-  .leftside-1 h2 {
-    margin-left: 80px;
-    margin-top: 60%;
-    font-size: 42px;
-    width: 320px;
-  }
-
-  .leftside-2 p {
-    margin-left: 80px;
-    width: 320px;
-  }
-
+@media (max-width: 1399px) {
+  .leftside-1 h2,
+  .leftside-2 p,
   #get {
     margin-left: 80px;
   }
 
-  .rightside-1 img
-  {
-    width: 550px;
-    margin-left: 40px;
-    height: auto;
-  }
-
-   .rightside-2 img
-     {
-    width: 550px;
-    margin-left: 40%;
-    height: auto;
-    margin-top: -245px;
-  }
-
-  .newsletter input{
-    width: 30px;
-  }
-
-   .aboutpage img
-  {
-    margin-top: -290px;
-    height: 470px;
-    width: 550px;
-    margin-left: 120px;
-  }
-
-  .title h1
-  {
-    margin-top: 150px;
-    margin-left: 13%;
-  }
-
-  .aboutpage h2
-  {
-    margin-top: -40px;
-        margin-left: -130px;
-        width: 420px;
-  }
-}
-
-
-@media (max-width: 1005px) {
-
-  .home,
-  .main {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-  }
-
   .leftside-1 h2 {
-    font-size: 40px;
-    margin-left: 0;
-    margin-top: 80px;
-  }
-
-  .leftside-2 p {
-    margin-left: 50px;
-    font-size: 16px;
-    width: 260px;
-  }
-
-  #get {
-    margin-left: 0;
+    font-size: 44px;
+    margin-top: 55%;
   }
 
   .rightside-1 img,
   .rightside-2 img {
-    width: 90%;
-    margin-left: 0;
-    margin-top: 30px;
-    height: auto;
+    width: 540px;
   }
 
-  .search-bar-bg
-  {
-    margin-left: 10px;
+  .rightside-1 img {
+    margin-left: 8%;
   }
 
-  .aboutpage img
-  {
-    margin-top: -150px;
-    height: 380px;
+  .rightside-2 img {
+    margin-left: 44%;
+  }
+
+  .search-bar-bg {
+    max-width: calc(100% - 80px);
+    margin-left: 40px;
+    margin-right: 40px;
+  }
+
+  .title h1 {
+    margin-left: 90px;
+  }
+
+  .aboutpage {
+    padding-left: 90px;
+  }
+
+  .aboutpage img {
     width: 520px;
+    height: 480px;
+    margin-left: 180px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .leftside-1 h2,
+  .leftside-2 p,
+  #get {
     margin-left: 50px;
   }
 
-  .title h1
-  {
-    margin-top: 60px;
-    margin-left: 10%;
+  .leftside-1 h2 {
+    font-size: 38px;
+    margin-top: 45%;
   }
 
-  .aboutpage h2
-  {
-      
-        width: 350px;
-  }
-}
-
-@media (max-width:899px)
-{
-  .aboutpage img
-  {
-    margin-top: 10px;
-    height: 320px;
+  .rightside-1 img,
+  .rightside-2 img {
     width: 450px;
-    margin-left: -170px;
   }
 
-  .title h1
-  {
-   font-size: 30px;
-   text-align: center;
+  .rightside-1 img {
+    margin-left: 4%;
   }
 
-  .aboutpage h2
-  {
-    align-items: center;
-       width: 320px;
+  .rightside-2 img {
+    margin-left: 42%;
   }
-  .aboutpage
-  {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
- 
+
+  .hero-section {
+    padding: 80px 40px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .aboutpage img {
+    width: 430px;
+    height: 420px;
+    margin-left: 120px;
   }
 }
+
+@media (max-width: 991px) {
+  .nav-link {
+    margin-right: 0;
+    font-size: 16px;
+  }
+
+  .home,
+  .main,
+  .aboutpage {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .leftside-1 h2 {
+    font-size: 36px;
+    margin: 50px 30px 20px;
+  }
+
+  .leftside-2 p {
+    font-size: 17px;
+    margin: 10px 30px 0;
+  }
+
+  #get {
+    margin-left: 30px;
+  }
+
+  .rightside-1,
+  .rightside-2 {
+    display: block;
+    width: 100%;
+    padding: 0 30px;
+  }
+
+  .rightside-1 img,
+  .rightside-2 img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    margin: 25px 0 0;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .search-bar-bg {
+    width: auto;
+    max-width: none;
+    margin: 35px 20px 0;
+    padding: 24px 18px;
+    border-radius: 8px;
+  }
+
+  .property-types-section,
+  .contact-agent-section,
+  .property-agent-section {
+    padding: 60px 0;
+  }
+
+  .hero-section {
+    padding: 60px 20px;
+  }
+
+  .hero-content {
+    padding-left: 0;
+    padding-top: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .agent-title {
+    font-size: 31px;
+  }
+
+  .team-img,
+  .agent-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  .testimonial-wrapper {
+    padding: 30px;
+  }
+
+  .testimonial-box p br,
+  .container-our p br {
+    display: none;
+  }
+
+  .title h1 {
+    margin: 70px 30px 0;
+  }
+
+  .aboutpage {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .aboutpage img {
+    width: 100%;
+    height: 360px;
+    margin: 25px 0 0;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 767px) {
+  .leftside-1 h2 {
+    font-size: 31px;
+    margin: 40px 18px 18px;
+  }
+
+  .leftside-2 p {
+    font-size: 16px;
+    margin-left: 18px;
+    margin-right: 18px;
+  }
+
+  #get {
+    width: 140px;
+    height: 50px;
+    margin-left: 18px;
+  }
+
+  .rightside-1,
+  .rightside-2 {
+    padding: 0 18px;
+  }
+
+  .rightside-1 img,
+  .rightside-2 img {
+    height: 290px;
+  }
+
+  .search-bar-bg {
+    margin: 28px 12px 0;
+    padding: 18px 12px;
+  }
+
+  .search-bar-box .form-control,
+  .search-bar-box .form-select,
+  .search-bar-box .btn {
+    height: 46px;
+  }
+
+  .property-types-section,
+  .contact-agent-section,
+  .property-agent-section {
+    padding: 45px 0;
+  }
+
+  .property-card1 {
+    padding: 28px 15px;
+  }
+
+  .hero-section {
+    padding: 45px 12px;
+  }
+
+  .hero-content h1 {
+    font-size: 27px;
+  }
+
+  .hero-content ul {
+    padding-left: 0;
+  }
+
+  .property-img img,
+  .property-img-wrapper {
+    height: 220px;
+  }
+
+  .property-info {
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+
+  .agent-title {
+    font-size: 27px;
+  }
+
+  .agent-buttons {
+    flex-direction: column;
+  }
+
+  .agent-buttons .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .team-img,
+  .agent-img img {
+    height: 260px;
+  }
+
+  .container-our {
+    margin: 45px 15px 0;
+    font-size: 16px;
+  }
+
+  .container-our h1 {
+    font-size: 29px;
+  }
+
+  .testimonial-wrapper {
+    padding: 18px 12px;
+  }
+
+  .testimonial-box {
+    padding: 18px;
+  }
+
+  .testimonial-box p {
+    font-size: 16px;
+  }
+
+  .client-name,
+  .client-role {
+    font-size: 18px;
+  }
+
+  .footer {
+    padding: 50px 0 25px;
+  }
+
+  .newsletter {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .newsletter button {
+    padding: 10px 18px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .bottom-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+  }
+
+  .bottom-links span {
+    margin-left: 0;
+  }
+
+  .title h1 {
+    margin: 55px 18px 0;
+    font-size: 32px;
+  }
+
+  .aboutpage {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .aboutpage h2 {
+    font-size: 22px;
+    word-break: break-word;
+  }
+
+  .aboutpage img {
+    height: 290px;
+  }
+
+  .error-code {
+    font-size: 85px;
+  }
+}
+
+@media (max-width: 575px) {
+  .leftside-1 h2 {
+    font-size: 27px;
+  }
+
+  .rightside-1,
+  .rightside-2 {
+    padding: 0 12px;
+  }
+
+  .rightside-1 img,
+  .rightside-2 img,
+  .aboutpage img {
+    height: 230px;
+  }
+
+  .hero-content h1 {
+    font-size: 24px;
+  }
+
+  .agent-title {
+    font-size: 24px;
+  }
+
+  .property-img img,
+  .property-img-wrapper {
+    height: 200px;
+  }
+
+  .team-img,
+  .agent-img img {
+    height: 230px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 360px) {
+  .leftside-1 h2 {
+    font-size: 24px;
+  }
+
+  .leftside-2 p,
+  .testimonial-box p,
+  .agent-text {
+    font-size: 15px;
+  }
+
+  .rightside-1 img,
+  .rightside-2 img,
+  .aboutpage img {
+    height: 200px;
+  }
+
+  .property-info {
+    flex-direction: column;
+  }
+}
+
