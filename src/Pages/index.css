@@ -93,11 +93,16 @@ img {
 
 #get
 {
-    margin-left: 0;
-    width: 150px;
-    height: 60px;
-    margin-top: 15px;
-    color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 150px;
+  margin-left: 0;
+  margin-top: 15px;
+  padding: 14px 28px;
+  color: #fff;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 /*PROPERTY SEARCH BAR  */
@@ -806,8 +811,8 @@ img {
   }
 
   #get {
-    width: 140px;
-    height: 52px;
+    min-width: 140px;
+    padding: 13px 24px;
   }
 
   .search-bar-bg {
@@ -921,6 +926,12 @@ img {
     font-size: 28px;
   }
 
+  #get {
+    min-width: 132px;
+    padding: 12px 22px;
+    font-size: 15px;
+  }
+
   .gallery {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -939,7 +950,10 @@ img {
   .property-card1 {
     padding: 30px 15px;
   }
+
+  #get {
+    min-width: 124px;
+    padding: 11px 18px;
+    font-size: 14px;
+  }
 }
-
-
-
